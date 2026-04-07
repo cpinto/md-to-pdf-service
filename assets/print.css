@@ -1,0 +1,288 @@
+:root {
+  --ink: #18181b;
+  --muted: #5f6670;
+  --accent: #245ea8;
+  --line: #e4e7ec;
+  --line-strong: #cfd6df;
+  --paper: #ffffff;
+  --paper-soft: #f5f7fa;
+  --shadow: rgba(15, 23, 42, 0.06);
+}
+
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 11.5pt;
+  line-height: 1.68;
+  text-rendering: optimizeLegibility;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 1.5em 0 0.5em;
+  color: #161514;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  break-after: avoid-page;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 28pt;
+}
+
+h2 {
+  font-size: 18pt;
+}
+
+h3 {
+  font-size: 14pt;
+}
+
+h4,
+h5,
+h6 {
+  font-size: 12pt;
+  letter-spacing: -0.01em;
+}
+
+p,
+ul,
+ol,
+dl,
+table,
+blockquote,
+pre,
+figure {
+  margin: 0 0 1.1em;
+}
+
+p,
+li {
+  orphans: 3;
+  widows: 3;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 0.08em solid rgba(36, 94, 168, 0.2);
+}
+
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+hr {
+  display: none;
+}
+
+blockquote {
+  padding: 0.15em 0 0.15em 1.2em;
+  color: var(--muted);
+  border-left: 3px solid var(--line-strong);
+  font-style: italic;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+ul,
+ol {
+  padding-left: 1.4em;
+}
+
+li {
+  margin: 0.3em 0;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.45em;
+}
+
+code,
+pre {
+  font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+}
+
+code {
+  padding: 0.12em 0.32em;
+  border-radius: 0.3em;
+  background: var(--paper-soft);
+  font-size: 0.9em;
+}
+
+pre {
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #f7f8fa;
+  box-shadow: 0 8px 24px var(--shadow);
+  break-inside: avoid;
+}
+
+pre code {
+  display: block;
+  padding: 1.35rem 1.5rem;
+  background: transparent;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.6;
+}
+
+.codehilite {
+  margin: 0 0 1.35em;
+}
+
+.codehilite pre {
+  margin: 0;
+  padding: 1.35rem 1.5rem;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: inherit;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.7;
+  font-size: 0.95em;
+  box-shadow: none;
+}
+
+.codehilite pre code {
+  padding: 0;
+}
+
+.codehilite .hll {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  margin: 1.35em auto;
+  border-radius: 12px;
+  box-shadow: none;
+  border: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 0.94em;
+  break-inside: avoid;
+}
+
+thead th {
+  padding: 0.65em 0.6em;
+  border-bottom: 1px solid var(--line-strong);
+  text-align: left;
+  color: var(--muted);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+tbody td {
+  padding: 0.65em 0.6em;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+figure,
+table,
+img,
+pre,
+blockquote {
+  break-inside: avoid;
+}
+
+input[type="checkbox"] {
+  width: 0.95em;
+  height: 0.95em;
+  vertical-align: -0.1em;
+}
+
+.task-list-item {
+  list-style: none;
+  margin-left: -1.2em;
+}
+
+.task-list-item-checkbox {
+  margin-right: 0.55em;
+}
+
+.footnotes {
+  margin-top: 2.2em;
+  padding-top: 1em;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92em;
+}
+
+.footnote-ref,
+.footnote-backref {
+  border-bottom: 0;
+}
+
+@media screen {
+  body {
+    padding: 2rem 2.5rem;
+    background: #ffffff;
+  }
+
+  main {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: var(--paper);
+  }
+
+  main {
+    padding: 0;
+  }
+}
